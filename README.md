@@ -3,7 +3,7 @@
 **Solo founder & developer** building and operating AI-powered and automation products end to end — from backend and mobile apps to servers, payments and content pipelines.
 Creative studio: **[Wopi-D](https://wopi-d.com)** · *üreten yazılımcı*
 
-> 💼 **Open to remote work** — salaried roles or invoiced contracts, in your stack and tools: Python/FastAPI backends, React Native mobile apps, web apps, AI integrations and n8n automations, plus **website and mobile app testing** with a written report of every issue and how to reproduce it.
+> 💼 **Open to remote contract work and projects** — in your stack and tools: Python/FastAPI backends, React Native mobile apps, web apps, AI integrations and n8n automations, plus **website and mobile app testing** with a written report of every issue and how to reproduce it.
 
 Most of my production code lives in private repositories. Below are the products it powers, all live and in use.
 
